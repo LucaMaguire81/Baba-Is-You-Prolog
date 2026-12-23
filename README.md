@@ -5,6 +5,8 @@ SWI-Prolog. This repository contains the completed submission (four core
 predicates) and a test harness that validates it against the corrector's
 expectations.
 
+[![CI](https://github.com/LucaMaguire81/Baba-Is-You-Prolog/actions/workflows/ci.yml/badge.svg)](https://github.com/LucaMaguire81/Baba-Is-You-Prolog/actions/workflows/ci.yml)
+
 Baba Is You is a puzzle game where the rules are themselves blocks on the board:
 placing the words `BABA IS YOU` and `FLAG IS WIN` makes Baba controllable and the
 flag the goal. The engine re-reads the rules from the board after every move.
