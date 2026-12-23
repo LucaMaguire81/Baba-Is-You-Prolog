@@ -9,6 +9,8 @@ Baba Is You is a puzzle game where the rules are themselves blocks on the board:
 placing the words `BABA IS YOU` and `FLAG IS WIN` makes Baba controllable and the
 flag the goal. The engine re-reads the rules from the board after every move.
 
+![Baba Is You in Prolog](img/hero.png)
+
 ## What is implemented
 
 The PFL project starts from a working engine (`baba_base.pl`) with four
@@ -60,6 +62,8 @@ The script runs the three harnesses and exits non-zero if any case fails:
   reported.
 - `extra_tests.pl` adds around 90 edge cases, including determinism checks
   ("succeeded nondet" counts as a failure in the corrector).
+
+![Engine, submission and tests](img/gallery.png)
 
 ## Project structure
 
