@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# SWI-Prolog saved states
+*.qsave
+*.save
+*.pltmp
+
+# Course statement and saved web pages (not published)
+Trabalho_Pratico_*.pdf
+Codex*.html
+Codex*_files/
